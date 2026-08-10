@@ -1,0 +1,262 @@
+/* ===== SELECTOR UNIVERSAL ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* ===== SELECTOR DE ELEMENTO ===== */
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+}
+
+
+/* ===== SELECTOR DE ELEMENTO ===== */
+header{
+    background:#000b80;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+
+/* ===== SELECTOR DE ELEMENTO ===== */
+h1{
+    margin-bottom:15px;
+}
+
+
+/* ===== SELECTOR DE CLASE ===== */
+.menu{
+    list-style:none;
+}
+
+
+.menu li{
+    display:inline-block;
+    margin:10px;
+}
+
+
+/* ===== SELECTOR DESCENDIENTE ===== */
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+
+/* ===== SELECTOR PSEUDOCLASE ===== */
+nav ul li a:hover{
+    color:yellow;
+}
+
+
+.hero{
+    text-align:center;
+    padding:30px;
+}
+
+
+.hero img{
+    width:80%;
+    max-width:700px;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+
+section{
+    padding:30px;
+}
+
+
+.lista{
+    margin-left:30px;
+    margin-top:15px;
+}
+
+
+.lista li{
+    margin-bottom:10px;
+}
+
+
+table{
+    width:90%;
+    margin:auto;
+    border-collapse:collapse;
+}
+
+
+table,th,td{
+    border:1px solid black;
+}
+
+
+th{
+    background:#800015;
+    color:white;
+}
+
+
+th,td{
+    padding:10px;
+    text-align:center;
+}
+
+
+/* ===== GALERÍA ===== */
+
+.foto{
+    display:inline-block;
+    width:30%;
+    background:white;
+    margin:10px;
+    padding:15px;
+    text-align:center;
+    border-radius:10px;
+    vertical-align:top;
+}
+
+
+.foto img{
+    width:100%;
+    height:200px;
+    border-radius:10px;
+}
+
+
+/* ===== SERVICIOS TURÍSTICOS ===== */
+
+
+/* SELECTOR DE ID */
+#servicios{
+    background:white;
+    text-align:center;
+}
+
+
+/* SELECTOR DE CLASE */
+.servicios{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+
+/* SELECTOR DE CLASE */
+.servicio{
+    width:250px;
+    background:#f4f4f4;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+
+/* SELECTOR DESCENDIENTE */
+.servicio h3{
+    color:#008080;
+    margin-bottom:10px;
+}
+
+
+/* SELECTOR DESCENDIENTE */
+.servicio p{
+    text-align:justify;
+    line-height:1.5;
+}
+
+
+/* SELECTOR PSEUDOCLASE */
+.servicio:hover{
+    transform:scale(1.05);
+}
+
+
+
+#contacto{
+    background:#ffffff;
+}
+
+
+form{
+    width:400px;
+    margin:auto;
+}
+
+
+label{
+    display:block;
+    margin-top:12px;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid gray;
+    border-radius:5px;
+}
+
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    background:#806b00;
+    color:rgb(255, 255, 255);
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+
+button:hover{
+    background:#006666;
+}
+
+
+footer{
+    background:#008080;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+
+/* ===== SELECTOR MEDIA QUERY ===== */
+@media screen and (max-width:768px){
+
+.menu li{
+    display:block;
+}
+
+.foto{
+    width:90%;
+}
+
+.hero img{
+    width:95%;
+}
+
+form{
+    width:90%;
+}
+
+.servicio{
+    width:90%;
+}
+
+}
